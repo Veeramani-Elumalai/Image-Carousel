@@ -6,5 +6,5 @@
    devtool: 'inline-source-map',
    devServer: {
      static: './dist',
-   },
+   },  
  });

@@ -1,0 +1,35 @@
+/* Container positioning */
+.dropDownContainer {
+  position: relative;
+  display: inline-block;
+}
+
+/* Hide menu by default */
+.dropDownMenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  min-width: 150px;
+  z-index: 1000;
+}
+
+/* Show menu when visible class is added */
+.dropDownMenu.visible {
+  display: block;
+}
+
+/* Style individual items */
+.dropDownMenu li {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.dropDownMenu li:hover {
+  background-color: #f0f0f0;
+}
