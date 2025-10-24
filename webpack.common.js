@@ -8,14 +8,17 @@ module.exports = {
     filename: "main.js",
     path: path.resolve(__dirname, "dist"),
     clean: true,
+    assetModuleFilename: 'assets/[name][ext]',
   },
   devtool: "eval-source-map",
   devServer: {
     watchFiles: ["./src/template.html"],
+    static: './dist',
   },
   plugins: [
     new HtmlWebpackPlugin({
       template: "./src/template.html",
+      title: "Image Carousel",
     }),
   ],
   module: {
@@ -31,6 +34,9 @@ module.exports = {
       {
         test: /\.(png|svg|jpg|jpeg|gif)$/i,
         type: "asset/resource",
+        generator: {
+          filename: 'assets/[name][ext]'
+        }
       },
     ],
   },
